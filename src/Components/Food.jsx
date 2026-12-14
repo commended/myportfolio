@@ -1,5 +1,5 @@
 function Food() {
-  const food1 = "Pizza";
+  const food1 = "foods";
   const food2 = "Sushi";
   const food3 = "Tacos";
 
